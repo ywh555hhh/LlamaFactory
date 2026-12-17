@@ -1,0 +1,9 @@
+services:
+  review:
+    build: .
+    image: wayne-office:trace17
+    network_mode: none
+    read_only: true
+    volumes:
+      - ./runs:/runs:ro
+    command: ["/runs/${RUN:-2b}"]

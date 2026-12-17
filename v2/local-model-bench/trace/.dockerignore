@@ -1,0 +1,5 @@
+*
+!offline/
+offline/*
+!offline/bench
+!Dockerfile
